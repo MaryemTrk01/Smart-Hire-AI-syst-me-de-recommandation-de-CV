@@ -1,0 +1,27 @@
+# Dependencies and virtual environments
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output and logs
+dist/
+build/
+*.log
+
+# Uploaded CVs contain personal information
+server/pdfs/*
+!server/pdfs/.gitkeep
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+desktop.ini
+
